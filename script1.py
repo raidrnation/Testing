@@ -1,7 +1,5 @@
-from modules.d522 import csv_reader, command_runner
-from pathlib import Path
-import csv
+from classes.my_classess import Car
 
-CSV_FILE = Path("C:/Users/ohana/Downloads/data.csv")
+my_car = Car("Nissan", "350Z", 2008, 70000, "Used", "White")
 
-print(csv_reader())
+print(my_car.__dict__)
